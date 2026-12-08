@@ -45,7 +45,7 @@ npm run preview
 
 ## Publicação
 
-Site publicado: **[inserir link após publicar]**
+Site publicado: **[https://loja-moto-pecas-github.vercel.app/]**
 
 Para publicar na Vercel, envie o projeto para o GitHub e importe o repositório na Vercel. Use o framework Vite, comando `npm run build` e diretório de saída `dist`. O arquivo `vercel.json` já está configurado para as rotas. Também há a opção de publicar na Netlify (com `public/_redirects`).
 
