@@ -53,7 +53,10 @@ Para publicar na Vercel, envie o projeto para o GitHub e importe o repositório 
 
 Após executar o projeto, tire prints do catálogo e do carrinho. Crie uma pasta `prints` e salve as imagens como `catalogo.png` e `carrinho.png`. Descomente as linhas abaixo quando adicionar os arquivos.
 
-<!--
+## Prints
+
+### Catálogo
 ![Catálogo](prints/catalogo.png)
+
+### Carrinho
 ![Carrinho](prints/carrinho.png)
--->
